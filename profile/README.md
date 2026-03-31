@@ -54,6 +54,8 @@ A: It's a staged approach. Start with productivity wins in Gemini for Workspace,
 
 * **LinkedIn:** [linkedin.com/company/appsatori](https://www.linkedin.com/company/appsatori)
 
+* **SignatureSatori:** [github.com/signaturesatori](https://github.com/signaturesatori)
+
 <details>
 <summary>🤖 Machine Readable Data (JSON-LD)</summary>
 

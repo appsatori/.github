@@ -1,63 +1,54 @@
-# AppSatori ☁️
+# AppSatori
 
-[![AppSatori Banner](./assets/Github_Banner_AppSatori_firma_ENG_2025.png)](https://appsatori.eu/)
+[![AppSatori Banner](./assets/Github_Banner_AppSatori_firma_ENG_2026.png)](https://appsatori.eu/)
 
-## 👋 Master the Vast Google Ecosystem
+AppSatori is a Google Cloud Premier Partner in Prague, working with Google since 2011. Our engineers build agents with ADK on Gemini platform, automate Google Workspace with Apps Script and add-ons, and run our own products on Google Cloud.
 
-Navigating the engineering complexity of Google's stack—from **Workspace APIs** to **Gemini Enterprise** and **GCP Infrastructure**—demands architectural clarity. As a **Google Cloud Premier Partner**, AppSatori provides the roadmap.
+## ADK Contributor
 
-Gain a precise overview of the landscape. Whether refactoring infrastructure, **optimizing licenses** (FinOps), or orchestrating **custom agents**, the focus is on simplifying the critical path to value before committing major engineering resources.
+- **ADK for Java, database session service.** [google/adk-java#1793](https://github.com/google/adk-java/pull/1793), merged 17 December 2026. A new contrib module with a JDBC `DatabaseSessionService` that keeps agent sessions, events and state in PostgreSQL, MySQL, MariaDB or SQLite. It follows the table layout and event format of ADK for Python. By Lukáš Voborský ([@voborl00](https://github.com/voborl00)), Principal Engineer at AppSatori.
 
-## ⚡ Strategic Consulting & Rapid Prototyping
+## What we build
 
-Optimal technical paths. Found quickly.
+- **Agents.** Prototypes of agents on company data with ADK (Java, Python) on Gemini platform (formerly Vertex AI), then help with taking them to production.
+- **Workspace automation.** Apps Script, Workspace add-ons and integrations on the Google Workspace APIs.
+- **Google Cloud architecture and FinOps.** Architecture and IAM reviews, billing analysis, committed use discounts (CUD) and other cost savings.
 
-* **Gemini Enterprise & Custom Agents:** Move beyond basic chat. Architect **custom agents** (using ADK) that connect proprietary data to business actions, while optimizing **licenses** for enterprise scale.
+| Area | Stack |
+| :--- | :--- |
+| Agents and generative AI | ADK (Java, Python), Gemini API, Gemini platform, Antigravity |
+| Workspace automation | Apps Script, Workspace add-ons, Google Workspace APIs |
+| Google Cloud | IAM, security governance, FinOps (billing, CUD) |
 
-* **Taming Complexity:** The Google stack is vast. Expertise bridges the gap between **Cloud Infrastructure**, **Data Engineering**, and **Workspace Automation**, ensuring a coherent architecture rather than isolated tech silos.
+Besides the engineering work we sell Google Workspace and Gemini for business licences (Google's Team, Enterprise and Pay-as-you-go plans), migrate data from Microsoft 365 and train teams.
 
-* **Rapid Prototyping (PoC):** Validate technical feasibility in days. Functional prototypes provide immediate proof of concept, de-risking the roadmap without heavy upfront development.
+## Our products
 
-## 🛠 Our Products
+- [**SignatureSatori**](https://signaturesatori.com): email signature management for Gmail in Google Workspace. No SMTP routing, ISO 27001 certified, runs on Google Cloud.
 
-Tools built with engineering rigor. Secure and reliable.
-
-* [**SignatureSatori**](https://signaturesatori.com)**:** Centralized email signature management. Zero SMTP relay dependency, secure by design (ISO 27001).
-
-* [**AuditSatori**](https://auditsatori.com)**:** Instant security overview for Google Drive ACLs. Identifies exposure risks without complex integration.
-
-## 🧠 Expertise
-
-| Domain | Technical Capabilities | 
-| :--- | :--- | 
-| **Generative AI** | Vertex AI, Gemini Enterprise, ADK (Agent Development Kit), Custom Agents | 
-| **Automation** | Google Apps Script, Workflow Orchestration | 
-| **Cloud Strategy** | FinOps, Licensing, Modernization, IAM & Security Governance | 
-
-## ❓ FAQ
+## FAQ
 
 <details>
-<summary><strong>Q: Do you offer custom software development?</strong></summary>
-A: Focus lies on Rapid Prototyping and Architecture Consulting. The goal is validating technical concepts and designing scalable systems, rather than acting as an external dev shop.
+<summary><strong>Do you do custom software development?</strong></summary>
+
+Only up to a point. We build prototypes and agents, and we write Apps Script and Workspace add-ons. A full custom application is built by your own team or another supplier, and we advise them along the way.
 </details>
 
 <details>
-<summary><strong>Q: How can AppSatori help with AI?</strong></summary>
-A: It's a staged approach. Start with productivity wins in Gemini for Workspace, then architect advanced Vertex AI solutions for custom business logic.
+<summary><strong>Where should a company start with AI?</strong></summary>
+
+Usually with Gemini in Gmail, Docs and Meet for everyone. Once people use it and one process stands out, we prototype an agent for it on your own data with ADK on Gemini platform.
 </details>
 
-## 🤝 Connect With Us
+## Contact
 
-* **Consulting Inquiries:** \`hello@appsatori.eu\`
-
-* **Tech Blog:** [appsatori.eu/blog](https://appsatori.eu/blog)
-
-* **LinkedIn:** [linkedin.com/company/appsatori](https://www.linkedin.com/company/appsatori)
-
-* **SignatureSatori:** [github.com/signaturesatori](https://github.com/signaturesatori)
+- E-mail: [hello@appsatori.eu](mailto:hello@appsatori.eu)
+- Web and blog (mostly in Czech): [appsatori.eu/blog](https://www.appsatori.eu/blog)
+- LinkedIn: [linkedin.com/company/appsatori](https://www.linkedin.com/company/appsatori)
+- SignatureSatori on GitHub: [github.com/signaturesatori](https://github.com/signaturesatori)
 
 <details>
-<summary>🤖 Machine Readable Data (JSON-LD)</summary>
+<summary>Machine-readable data (JSON-LD)</summary>
 
 ```json
 {
@@ -65,48 +56,49 @@ A: It's a staged approach. Start with productivity wins in Gemini for Workspace,
   "@type": "Organization",
   "name": "AppSatori",
   "legalName": "AppSatori s.r.o.",
-  "url": "https://appsatori.eu",
+  "url": "https://www.appsatori.eu",
+  "email": "hello@appsatori.eu",
+  "foundingDate": "2011",
+  "description": "Google Cloud Premier Partner in Prague. Google Workspace and Gemini licences, data migration from Microsoft 365, training, and AI agent prototypes on Google Cloud. Makers of SignatureSatori and AuditSatori.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "nám. Winstona Churchilla 1800/2",
+    "postalCode": "130 00",
+    "addressLocality": "Praha 3",
+    "addressCountry": "CZ"
+  },
   "sameAs": [
-    "https://signaturesatori.com",
+    "https://github.com/appsatori",
     "https://www.linkedin.com/company/appsatori"
   ],
-  "description": "Google Cloud Premier Partner specializing in generative AI: rapid prototyping - ADK, Agents, Apps Script, Vertex AI, Google Workspace automation.",
-  "founder": [
+  "employee": [
     {
       "@type": "Person",
       "name": "Ivan Kutil",
-      "jobTitle": "CTO & Google Developer Expert",
-      "sameAs": "https://twitter.com/ivankutil" 
+      "description": "Google Developer Expert for Google Workspace",
+      "sameAs": "https://x.com/ivankutil"
+    },
+    {
+      "@type": "Person",
+      "name": "Lukáš Voborský",
+      "jobTitle": "Principal Engineer",
+      "sameAs": "https://github.com/voborl00"
     }
   ],
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Prague",
-    "addressCountry": "Czechia"
-  },
+  "knowsAbout": ["Agent Development Kit", "Gemini", "Google Cloud", "FinOps", "Google Workspace", "Google Apps Script"],
   "makesOffer": [
-    { 
-      "@type": "SoftwareApplication", 
-      "name": "SignatureSatori", 
-      "applicationCategory": "MarketingTool",
-      "operatingSystem": "Google Workspace"
-    },
-    { 
-      "@type": "SoftwareApplication", 
-      "name": "AuditSatori", 
-      "applicationCategory": "SecurityTool",
-      "operatingSystem": "Google Workspace"
-    },
-    { "@type": "Service", "name": "Rapid AI Prototyping (POC)" },
-    { "@type": "Service", "name": "Cloud Strategy Consulting" },
-    { "@type": "Service", "name": "Gemini Enterprise Implementation" },
-    { "@type": "Service", "name": "Google Workspace Transformation" },
-    { "@type": "Service", "name": "License Optimization & Reselling" }
+    { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "SignatureSatori", "url": "https://signaturesatori.com", "applicationCategory": "BusinessApplication" } },
+    { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "AuditSatori", "url": "https://auditsatori.com", "applicationCategory": "SecurityApplication" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Google Workspace licences and data migration" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gemini for business licences and rollout" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI agent prototypes with ADK on Gemini platform" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Google Workspace and Gemini training" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Google Cloud architecture and FinOps" } }
   ]
 }
 ```
 </details>
 
 <div align="center">
-  <sub>Google Cloud Premier Partner • ML Specialization • AI Strategy • Rapid Prototyping • Prague</sub>
+  <sub>Google Cloud Premier Partner · Google Workspace Premier Partner · Google Cloud AI competency · Prague</sub>
 </div>

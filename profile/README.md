@@ -6,7 +6,7 @@ AppSatori is a Google Cloud Premier Partner in Prague, working with Google since
 
 ## ADK Contributor
 
-- **ADK for Java, database session service.** [google/adk-java#1793](https://github.com/google/adk-java/pull/1793), merged 17 December 2026. A new contrib module with a JDBC `DatabaseSessionService` that keeps agent sessions, events and state in PostgreSQL, MySQL, MariaDB or SQLite. It follows the table layout and event format of ADK for Python. By Lukáš Voborský ([@voborl00](https://github.com/voborl00)), Principal Engineer at AppSatori.
+We contribute to Google's open-source Agent Development Kit (ADK) for Java. Our `DatabaseSessionService`, which stores AI agent sessions, events and state in PostgreSQL, MySQL, MariaDB and SQLite, is part of the official [google/adk-java](https://github.com/google/adk-java) repository as a contrib module ([#1793](https://github.com/google/adk-java/pull/1793), merged 17 December 2026). Built by Lukáš Voborský ([@voborl00](https://github.com/voborl00)), Principal Engineer at AppSatori.
 
 ## What we build
 
